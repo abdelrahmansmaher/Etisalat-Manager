@@ -1,0 +1,45 @@
+name: Exam site
+
+# The public branch exam (GitHub Pages). Its questions are generated from
+# the content, so every morning after the price sync it is rebuilt with the
+# current prices.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/content/**'
+      - 'tool/exam/**'
+      - '.github/workflows/exam-pages.yml'
+  schedule:
+    - cron: '45 4 * * *' # after the 03:17 price sync
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tool/exam/build.py site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
