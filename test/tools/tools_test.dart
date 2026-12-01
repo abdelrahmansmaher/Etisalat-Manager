@@ -436,9 +436,23 @@ void main() {
         tester.element(find.text('سؤال اليوم')),
       );
       final daily = deck.daily(container.read(clockProvider)())!;
-      await tester.tap(find.text(daily.choices.first).first);
+      expect(daily.choices, isNotEmpty);
+      // By key: a choice holding a code (`*319#`) is drawn in pieces, so
+      // its text cannot be found whole on the days it comes up.
+      await tester.ensureVisible(_key('daily-choice-0'));
+      await tester.tap(_key('daily-choice-0'));
       await tester.pumpAndSettle();
       expect(find.text('أجبت عن سؤال اليوم'), findsOneWidget);
+    });
+
+    test('a daily question exists for every day of the year', () {
+      final start = DateTime(2026, 1, 1);
+      for (var d = 0; d < 366; d++) {
+        final q = deck.daily(start.add(Duration(days: d)));
+        expect(q, isNotNull, reason: 'day $d');
+        expect(q!.choices.toSet(), hasLength(q.choices.length));
+        expect(q.choices, contains(q.card.answer));
+      }
     });
 
     testWidgets('cards: reveal, answer, next', (tester) async {

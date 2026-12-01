@@ -254,8 +254,9 @@ class _DailyCard extends ConsumerWidget {
             style: AppTypography.titleM.copyWith(color: c.textPrimary),
           ),
           const SizedBox(height: AppSpacing.sm),
-          for (final choice in question.choices) ...[
+          for (final (i, choice) in question.choices.indexed) ...[
             _ChoiceButton(
+              key: ValueKey('daily-choice-$i'),
               label: choice,
               state: !answeredToday
                   ? _ChoiceVisual.idle
@@ -281,7 +282,12 @@ class _DailyCard extends ConsumerWidget {
 enum _ChoiceVisual { idle, correct, wrong, dimmed }
 
 class _ChoiceButton extends StatelessWidget {
-  const _ChoiceButton({required this.label, required this.state, this.onTap});
+  const _ChoiceButton({
+    super.key,
+    required this.label,
+    required this.state,
+    this.onTap,
+  });
 
   final String label;
   final _ChoiceVisual state;
