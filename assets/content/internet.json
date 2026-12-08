@@ -1,7 +1,7 @@
 {
   "section": "internet",
   "source_document": "pdf_guide_2026_11",
-  "as_of": "2026-11-26",
+  "as_of": "2026-12-08",
   "items": [
     {
       "id": "net-super-connect-10-5",
@@ -4948,75 +4948,6 @@
       ]
     },
     {
-      "id": "net-dsl-old-70mb-250gb",
-      "type": "package",
-      "category_ar": "أرضي 70 / 100 / 200 ميجا",
-      "family": "dsl",
-      "title_ar": "إنترنت أرضي 70 ميجا — 250 جيجا",
-      "summary_ar": "250 جيجا، شهري، بـ 590 ج",
-      "facts": [
-        {
-          "label_ar": "السعر (قبل الضريبة)",
-          "value": "590",
-          "kind": "price",
-          "unit": "ج"
-        },
-        {
-          "label_ar": "الحصة (إنترنت)",
-          "value": "250",
-          "kind": "quantity",
-          "unit": "جيجا"
-        },
-        {
-          "label_ar": "الصلاحية",
-          "value": "شهري",
-          "kind": "duration"
-        },
-        {
-          "label_ar": "السرعة",
-          "value": "حتى 70 ميجا",
-          "kind": "text"
-        },
-        {
-          "label_ar": "هدية",
-          "value": "50% سعة إضافية لمدة 3 شهور",
-          "kind": "text"
-        },
-        {
-          "label_ar": "بعد نفاد الباقة",
-          "value": "مستمر بسرعة 256 كيلوبت",
-          "kind": "text"
-        }
-      ],
-      "price_egp": 590,
-      "quota_gb": 250,
-      "codes": [],
-      "phones": [],
-      "tags": [
-        "ارضي",
-        "vdsl",
-        "adsl"
-      ],
-      "status": "confirmed",
-      "status_note_ar": "مؤكد من الموقع الرسمي (23 نوفمبر 2026).",
-      "sources": [
-        {
-          "name": "الدليل الشامل لموظف فرع اتصالات مصر (نوفمبر 2026)",
-          "type": "pdf_guide"
-        },
-        {
-          "name": "الموقع الرسمي — eHome DSL (تم التحقق 2026-11-23)",
-          "url": "https://www.eand.com.eg/portal/eHome/eHome-DSL",
-          "type": "official_site",
-          "checked_at": "2026-11-23"
-        }
-      ],
-      "pdf_pages": [
-        36,
-        37
-      ]
-    },
-    {
       "id": "net-dsl-old-100mb-250gb",
       "type": "package",
       "category_ar": "أرضي 70 / 100 / 200 ميجا",
@@ -8517,6 +8448,114 @@
       ],
       "pdf_pages": [
         39
+      ]
+    },
+    {
+      "id": "auto-ehome-dsl-speed-up-to-30-mb-500",
+      "type": "package",
+      "category_ar": "Boosters الأرضي",
+      "family": "addon",
+      "title_ar": "أرضي حتى 30 ميجا 500 جيجا (سرعة تصل إلى 30 ميجا)",
+      "title_en": "",
+      "summary_ar": "500 جيجا بـ 660 ج",
+      "facts": [
+        {
+          "label_ar": "السعر",
+          "value": "660",
+          "kind": "price",
+          "unit": "ج"
+        },
+        {
+          "label_ar": "الحصة (جيجا)",
+          "value": "500",
+          "kind": "quantity"
+        },
+        {
+          "label_ar": "هدية",
+          "value": "عرض 50 % جيجابايتس اكتر لمدة 3 أشهر",
+          "kind": "text"
+        }
+      ],
+      "price_egp": 660,
+      "quota_gb": 500,
+      "codes": [],
+      "phones": [],
+      "tags": [
+        "أرضي",
+        "حتى",
+        "30",
+        "ميجا",
+        "500",
+        "جيجا",
+        "(سرعة",
+        "تصل",
+        "إلى",
+        "ميجا)",
+        "جديد"
+      ],
+      "status": "confirmed",
+      "status_note_ar": "مؤكد من الموقع الرسمي (8 ديسمبر 2026).",
+      "sources": [
+        {
+          "name": "الموقع الرسمي —  (تم التحقق 2026-12-08)",
+          "url": "https://www.eand.com.eg/portal/eHome/eHome-DSL",
+          "type": "official_site",
+          "checked_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "auto-ehome-dsl-speed-up-to-70-mb-300",
+      "type": "package",
+      "category_ar": "Boosters الأرضي",
+      "family": "addon",
+      "title_ar": "أرضي حتى 30 ميجا 300 جيجا (سرعة تصل إلى70 ميجا)",
+      "title_en": "",
+      "summary_ar": "300 جيجا بـ 690 ج",
+      "facts": [
+        {
+          "label_ar": "السعر",
+          "value": "690",
+          "kind": "price",
+          "unit": "ج"
+        },
+        {
+          "label_ar": "الحصة (جيجا)",
+          "value": "300",
+          "kind": "quantity"
+        },
+        {
+          "label_ar": "هدية",
+          "value": "عرض 50 % جيجابايتس اكتر لمدة 3 أشهر",
+          "kind": "text"
+        }
+      ],
+      "price_egp": 690,
+      "quota_gb": 300,
+      "codes": [],
+      "phones": [],
+      "tags": [
+        "أرضي",
+        "حتى",
+        "30",
+        "ميجا",
+        "300",
+        "جيجا",
+        "(سرعة",
+        "تصل",
+        "إلى70",
+        "ميجا)",
+        "جديد"
+      ],
+      "status": "confirmed",
+      "status_note_ar": "مؤكد من الموقع الرسمي (8 ديسمبر 2026).",
+      "sources": [
+        {
+          "name": "الموقع الرسمي —  (تم التحقق 2026-12-08)",
+          "url": "https://www.eand.com.eg/portal/eHome/eHome-DSL",
+          "type": "official_site",
+          "checked_at": "2026-12-08"
+        }
       ]
     }
   ]
